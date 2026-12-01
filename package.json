@@ -1,0 +1,1 @@
+{"description":"মাইক্রো টাস্ক মার্কেটপ্লেস — ছোট কাজ পোস্ট করুন, কাজ করে আয় করুন (বিকাশ/নগদ/রকেট/Binance/PayPal)","engines":{"node":">=18"},"license":"MIT","main":"server.js","name":"micro-task-website","scripts":{"start":"node server.js"},"version":"1.0.0"}

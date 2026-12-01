@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: micro-task-website
+    env: node
+    plan: free
+    buildCommand: "echo ok"
+    startCommand: "node server.js"
